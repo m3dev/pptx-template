@@ -23,7 +23,7 @@ Unreleased
 ----------
 
   - Dropped Python 3.10 support (end of life in 2026-10)
-  - Updated locked Pillow to 13.0.0
+  - Updated locked dependencies: Pillow 13.0.0, lxml 6.2.1, pytest 9.2.0, Pygments 2.21.0
 
 1.0.0 (2024-12)
 ---------------
