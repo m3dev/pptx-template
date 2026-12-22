@@ -1,7 +1,7 @@
 # pptx-template
 
 [![Test](https://github.com/m3dev/pptx-template/actions/workflows/test.yml/badge.svg)](https://github.com/m3dev/pptx-template/actions/workflows/test.yml)
-[![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green)](LICENSE)
 
 ## 概要
@@ -11,7 +11,7 @@ pptx-template は pptx のテンプレートを元に、別途用意した JSON 
 定型レポートなどで大量のグラフ付きスライドを作成する際の作業を代行してくれます。
 
   - テンプレートには "{sales.0.june.us}" のような形で JSON内の値を指す id を記入できます
-  - Python 3.10+, pandas, python-pptx に依存しています
+  - Python 3.11+, pandas, python-pptx に依存しています
   - 扱う json や csv の 文字コードは utf-8 前提です
 
 ### テキスト置換
@@ -37,7 +37,7 @@ pptx_template --out out.pptx --template test.pptx --model model.json
 
 ### 必要条件
 
-- Python 3.10, 3.11, 3.12, または 3.13
+- Python 3.11, 3.12, または 3.13
 - [uv](https://docs.astral.sh/uv/)（推奨）または pip
 
 ### インストール
@@ -115,7 +115,7 @@ cli.main()
 
 1. featureブランチを作成する
 2. 実装する
-3. 全Pythonバージョン（3.10, 3.11, 3.12, 3.13）でテストを実行する
+3. 全Pythonバージョン（3.11, 3.12, 3.13）でテストを実行する
 4. pushする
 5. GitHub上でPull Requestを作成する
 6. コードレビューを依頼する

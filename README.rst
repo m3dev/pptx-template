@@ -11,13 +11,19 @@ This helps your routine reporting work that have many manual copy-paste from exc
   - Building a new powerpoint presentation file from a "template" pptx file which contains "id"
   - Import some strings and CSV data which is defined in a JSON config file or a Python dict
   - "id" in pptx template is expressed as a tiny DSL, like "{sales.0.june.us}"
-  - Requires Python 3.10+, pandas, python-pptx
+  - Requires Python 3.11+, pandas, python-pptx
   - For now, only UTF-8 encoding is supported for json, csv
 
 For further information, please visit GitHub: https://github.com/m3dev/pptx-template
 
 Changelog
 =========
+
+Unreleased
+----------
+
+  - Dropped Python 3.10 support (end of life in 2026-10)
+  - Updated locked Pillow to 13.0.0
 
 1.0.0 (2024-12)
 ---------------
