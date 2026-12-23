@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pptx-template"
-version = "1.0.0"
+version = "1.0.1"
 description = "The PowerPoint presentation builder using template.pptx and data(json and csv)"
 readme = "README.rst"
 license = "Apache-2.0"

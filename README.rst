@@ -19,8 +19,8 @@ For further information, please visit GitHub: https://github.com/m3dev/pptx-temp
 Changelog
 =========
 
-Unreleased
-----------
+1.0.1 (2026-12)
+---------------
 
   - Dropped Python 3.10 support (end of life in 2026-10)
   - Updated locked dependencies: Pillow 13.0.0, lxml 6.2.1, pytest 9.2.0, Pygments 2.21.0
