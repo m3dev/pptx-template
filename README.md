@@ -1,7 +1,7 @@
 # pptx-template
 
 [![Test](https://github.com/m3dev/pptx-template/actions/workflows/test.yml/badge.svg)](https://github.com/m3dev/pptx-template/actions/workflows/test.yml)
-[![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)](https://www.python.org/)
+[![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-blue)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-Apache%202.0-green)](LICENSE)
 
 ## Overview
@@ -13,7 +13,7 @@ This helps your routine reporting work that have many manual copy-paste from exc
   - Building a new powerpoint presentation file from a "template" pptx file which contains "id"
   - Import some strings and CSV data which is defined in a JSON config file or a Python dict
   - "id" in pptx template is expressed as a tiny DSL, like "{sales.0.june.us}"
-  - Requires Python 3.10+, pandas, python-pptx
+  - Requires Python 3.11+, pandas, python-pptx
   - For now, only UTF-8 encoding is supported for json, csv
 
 ### Text substitution
@@ -39,7 +39,7 @@ pptx_template --out out.pptx --template test.pptx --model model.json
 
 ### Requirements
 
-- Python 3.10, 3.11, 3.12, or 3.13
+- Python 3.11, 3.12, or 3.13
 - [uv](https://docs.astral.sh/uv/) (recommended) or pip
 
 ### Installation
@@ -117,7 +117,7 @@ cli.main()
 
 1. Create a feature branch
 2. Implement the new feature
-3. Test with all versions of Python (3.10, 3.11, 3.12, 3.13)
+3. Test with all versions of Python (3.11, 3.12, 3.13)
 4. Push changes to the feature branch
 5. Create a Pull Request on GitHub
 6. Request a code review

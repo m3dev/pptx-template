@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "pptx-template"
-version = "1.0.0"
+version = "1.0.1"
 description = "The PowerPoint presentation builder using template.pptx and data(json and csv)"
 readme = "README.rst"
 license = "Apache-2.0"
@@ -16,13 +16,12 @@ classifiers = [
     "Development Status :: 4 - Beta",
     "Topic :: Utilities",
     "Programming Language :: Python :: 3",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Operating System :: OS Independent",
 ]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = [
     "python-pptx>=1.0.0",
     "pandas>=2.0.0",
